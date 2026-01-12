@@ -1,0 +1,194 @@
+* {
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: akiraExpanded;
+  src: url('/Akira\ Expanded\ Demo.otf');
+}
+
+body {
+  background-color: #111111;
+  background-image: url('/bgimg5.png');
+  background-repeat: no-repeat;
+  background-position: 25% 15%;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  background-color: #111111;
+  color: white;
+}
+
+/* Navbar Styles */
+.navbar {
+  background: #111111;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.navdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo a {
+  padding-left: 100px;
+  font-family: akiraExpanded;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  padding-right: 100px;
+  display: inline-block;
+}
+
+.navbar li a {
+  font-family: akiraExpanded;
+  color: white;
+  font-size: 17px;
+  font-weight: normal;
+  margin-right: 25px;
+}
+
+/* Banner Styles */
+.bannertext {
+  padding-left: 1000px;
+  padding-top: 100px;
+  line-height: 85px;
+  font-size: 120px;
+  font-family: akiraExpanded;
+  color: #FFAE00;
+  margin: 0;
+}
+
+/* About Me Styles */
+.abtme {
+  color: white;
+  padding-left: 1000px;
+  font-size: 28px;
+  font-family: Roboto;
+  font-weight: light;
+  letter-spacing: 3px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.abtme svg {
+  margin-right: 10px;
+}
+
+.abtmeparagraph {
+  color: white;
+  font-family: roboto;
+  font-weight: light;
+  padding-left: 1000px;
+  padding-right: 50px;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Skills & Projects Styles */
+.sp {
+  color: white;
+  font-family: roboto;
+  font-size: 28px;
+  padding-left: 150px;
+  padding-top: 500px;
+  margin: 0;
+}
+
+.spParag {
+  color: white;
+  font-family: roboto;
+  font-weight: light;
+  font-size: 16px;
+  padding-left: 100px;
+  padding-right: 100px;
+  margin: 0;
+}
+
+.drwng {
+  width: auto;
+  padding-left: 100px;
+  padding-top: 40px;
+  max-width: 100%;
+  display: block;
+}
+
+.project {
+  color: white;
+  font-family: roboto;
+  font-weight: lighter;
+  font-size: 16px;
+  padding-left: 100px;
+  padding-top: 40px;
+  margin: 0;
+}
+
+.mock {
+  padding-left: 550px;
+  padding-top: 50px;
+  height: 500px;
+  width: 1000px;
+  display: block;
+}
+
+/* Contact Info Styles */
+.contactme {
+  color: white;
+  font-family: roboto;
+  font-weight: lighter;
+  font-size: 28px;
+  padding-left: 150px;
+  padding-top: 75px;
+  margin: 0;
+}
+
+.info {
+  color: white;
+  font-family: roboto;
+  font-weight: lighter;
+  font-size: 28px;
+  padding-left: 100px;
+  word-spacing: 450px;
+  margin: 0;
+}
+
+.info1 {
+  color: white;
+  font-family: roboto;
+  font-weight: lighter;
+  font-size: 28px;
+  padding-left: 100px;
+  word-spacing: 500px;
+  margin: 0;
+}
+
+.info2 {
+  color: white;
+  font-family: roboto;
+  font-weight: lighter;
+  font-size: 28px;
+  padding-left: 100px;
+  word-spacing: 500px;
+  margin: 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 20px 0;
+}
